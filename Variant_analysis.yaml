@@ -1,0 +1,20 @@
+name: variant-analysis
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.11
+  - bcftools
+  - tabix
+  - snpeff
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - pip
+  
+  - pip:
+      - pysam
+      - cyvcf2
